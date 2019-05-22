@@ -5,6 +5,6 @@ wiki.
 [reSoundCloud]()
 
 + [MVP list](MVP_list)
-+ [Schema](schema)
++ [Schema](Schema)
 
 
