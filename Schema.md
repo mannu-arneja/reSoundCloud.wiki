@@ -22,7 +22,6 @@
 | `url`                | string    | not null                       |
 | `img_url`            | string    | not null                       |
 | `title`              | string    | not null                       |
-| `genre`              | string    | not null                       |
 | `description`        | string    |                                |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
