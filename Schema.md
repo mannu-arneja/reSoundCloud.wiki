@@ -35,7 +35,8 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `text`            | integer   | not null,                      |     
+| `text`            | integer   | not null,                      |  
+| `track_id`        | integer   | not null                       |
 | `track_time`      | time      |                                |     
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
