@@ -6,6 +6,6 @@ wiki.
 
 + [MVP list](MVP_list)
 + [Schema](Schema)
-+ [sample state](sample state)
++ [sample state](sample_state)
 
 
