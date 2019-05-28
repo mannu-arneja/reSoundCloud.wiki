@@ -1,17 +1,12 @@
 ## Frontend Routes
 
 + `/`
-+ `/login`
-  + `SessionForm`
-+ `/signup`
-  + `SessionForm`
-+ `/tracks`
++ `/discover`  - explore/landing page
   + `TrackIndex` - featured tracks
     + `TrackItem`
 + `/users/:userId`
   + `ProfileComponent`
-  + `TrackIndex` - own tracks
-  + `TrackFeed` - tracks from followed users
+  + `TrackIndex` - own tracks / tracks from followed users
     + `TrackIndexItem`
 + `/tracks/new`
   + `TrackForm`
@@ -20,6 +15,5 @@
   + `CommentIndex`
     + `CommentIndexItem`
       + `CommentEdit`
-  + `CommentNew`
 + `/tracks/:trackId/edit`
   + `TrackForm`

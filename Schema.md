@@ -6,6 +6,8 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |         
+| `gender`          | string    | not null                  |
+| `age`             | integer   | not null                  |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -20,14 +22,13 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `url`                | string    | not null                       |
-| `img_url`            | string    | not null                       |
 | `title`              | string    | not null                       |
 | `description`        | string    |                                |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ 
++  foreign_key: author_id references `users`
   
 ## `comments`
 | column name       | data type | details                        |
@@ -40,7 +41,8 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+
++ foreign_key: user_id references `users`
++ foreign_key: track_id references `tracks`
 
 ## `likes`
 | column name       | data type | details                        |
@@ -51,11 +53,17 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
++ foreign_key: user_id references `users`
++ foreign_key: track_id references `tracks`
+
 ## `follows`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `follower_id`     | integer   | not null, indexed, foreign key |
-| `followed_id`      | integer   | not null, indexed, foreign key |
+| `followed_id`     | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
++ foreign_key: follower_id references `users`
++ foreign_key: followed_id references `users`

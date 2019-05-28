@@ -10,6 +10,7 @@
         title: "paranoid android",
         description: "90s classic"
         commentIds: [14,31,35]
+        likerIds: [11,24]
       },
       2: {
         id: 2,
@@ -19,6 +20,7 @@
         title: "read, eat, sleep",
         description: "experimental"
         commentIds: [4,21,32,41]
+        likerIds: [2,5]
       },
     },
     users: {
@@ -28,7 +30,7 @@
         email: "amaperson@aol.com"
         commentIds: [1, 3],     
         trackIds: [11, 32, 41],     
-        likedIds: [3, 21, 31, 45],    
+        likedTrackIds: [3, 21, 31, 45],    
         followingIds: [1, 24, 28],    
         followerIds: [4]
       },
@@ -38,7 +40,7 @@
         email: "xxsubtledetailsxx@hotmail.com"
         commentIds: [4, 6, 36, 62],     
         trackIds: [3, 15, 22],     
-        likedIds: [4, 45, 55],    
+        likedTrackIds: [4, 45, 55],    
         followingIds: [1, 3, 14, 15, 16, 18, 21],    
         followerIds: [4,6,7,11,26]
       },
@@ -51,30 +53,6 @@
             text: 'this is the cool part',
         },
     },
-    trackLikes: {
-      10: {
-        likerId: 11,
-        trackId: 1,
-      },
-      11: {
-        likerId: 25,
-        trackId: 1,
-      },
-      12: {
-        likerId: 25,
-        trackId: 3,
-      },
-    },
-    follows: {
-        4: {
-            followerId: 21,
-            followedId: 5,
-        },
-        11: {
-            followerId: 6,
-            followedId: 35,
-        },
-    },
   },
   ui: {
     loading: true/false
@@ -85,4 +63,6 @@
   },
   session: { currentUserId: 2 }
 }
+
+// trackLikes and follows not tracked by frontend
 ```
